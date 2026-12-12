@@ -1,0 +1,30 @@
+[project]
+name = "langchainaiagent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "duckduckgo-search==5.3.1b1",
+    "genai>=1.0.3",
+    "google-genai>=3.9.0",
+    "langchain==0.1.16",
+    "langchain-community==0.0.32",
+    "langchain-core==0.1.42",
+    "langchain-google-genai==1.0.2",
+    "langchain-groq>=0.1.2",
+    "langchainhub>=0.1.21",
+    "langsmith>=0.1.147",
+    "numpy==1.26.4",
+    "python-dotenv>=1.2.4",
+    "requests==2.31.0",
+    "streamlit==1.41.1",
+    "tavily-python>=0.8.5",
+]
+
+[project.scripts]
+langchainaiagent = "langchainaiagent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
